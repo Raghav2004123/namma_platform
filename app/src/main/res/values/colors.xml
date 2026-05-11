@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="railway_blue">#0D2E6E</color>
+    <color name="railway_blue_light">#1A4A9E</color>
+    <color name="golden_yellow">#FFD700</color>
+    <color name="golden_yellow_dark">#E6B800</color>
+    <color name="bg_dark">#0A1628</color>
+    <color name="card_dark">#112040</color>
+    <color name="white">#FFFFFF</color>
+    <color name="coach_general">#FFD700</color>
+    <color name="coach_ladies">#FF69B4</color>
+    <color name="coach_sleeper">#4CAF50</color>
+    <color name="coach_ac">#2196F3</color>
+    <color name="coach_engine">#FF6B35</color>
+    <color name="status_red">#FF3B30</color>
+    <color name="status_orange">#FF9500</color>
+    <color name="status_green">#34C759</color>
+</resources>

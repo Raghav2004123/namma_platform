@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ನಮ್ಮ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್</string>
+
+    <!-- IMPORTANT: Replace this with your actual Web Client ID from Firebase Console -->
+    <!-- Found at: Firebase Console → Authentication → Sign-in method → Google → Web client ID -->
+    <string name="default_web_client_id">662526153222-lv06hnt7mg1bjraqbu3lvkqg57aq53ek.apps.googleusercontent.com</string>
+
+    <string name="select_station">ನಿಲ್ದಾಣ ಆಯ್ಕೆ ಮಾಡಿ</string>
+    <string name="next_trains">ಮುಂದಿನ ರೈಲುಗಳು</string>
+    <string name="platform">ನಿಲ್ದಾಣ</string>
+    <string name="arrival">ಆಗಮನ</string>
+    <string name="departure">ನಿರ್ಗಮನ</string>
+    <string name="announce_kannada">ಕನ್ನಡದಲ್ಲಿ ಘೋಷಣೆ ಕೇಳಿ</string>
+    <string name="coach_layout">ಬೋಗಿ ವಿನ್ಯಾಸ</string>
+    <string name="general">ಸಾಮಾನ್ಯ</string>
+    <string name="ladies">ಮಹಿಳಾ</string>
+    <string name="sleeper">ಸ್ಲೀಪರ್</string>
+    <string name="engine">ಇಂಜಿನ್</string>
+</resources>

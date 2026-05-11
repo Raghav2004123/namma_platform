@@ -1,0 +1,154 @@
+{
+  "stations": [
+    {
+      "id": "YPR",
+      "name": "Yesvantpur Junction",
+      "kannada_name": "ಯಶವಂತಪುರ ಜಂಕ್ಷನ್"
+    },
+    {
+      "id": "SBC",
+      "name": "KSR Bengaluru City",
+      "kannada_name": "ಕೆ.ಎಸ್.ಆರ್. ಬೆಂಗಳೂರು"
+    },
+    {
+      "id": "TK",
+      "name": "Tumkur",
+      "kannada_name": "ತುಮಕೂರು"
+    },
+    {
+      "id": "DVG",
+      "name": "Davangere",
+      "kannada_name": "ದಾವಣಗೆರೆ"
+    },
+    {
+      "id": "HBL",
+      "name": "Hubballi Junction",
+      "kannada_name": "ಹುಬ್ಬಳ್ಳಿ ಜಂಕ್ಷನ್"
+    },
+    {
+      "id": "MYS",
+      "name": "Mysuru Junction",
+      "kannada_name": "ಮೈಸೂರು ಜಂಕ್ಷನ್"
+    }
+  ],
+  "trains": [
+    {
+      "train_no": "16589",
+      "train_name": "Rani Channamma Express",
+      "kannada_name": "ರಾಣಿ ಚೆನ್ನಮ್ಮ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+      "from": "SBC",
+      "to": "HBL",
+      "station_timings": {
+        "YPR": {
+          "arrival": "06:15",
+          "departure": "06:20",
+          "platform": 2,
+          "days": ["Mon", "Wed", "Fri", "Sun"]
+        },
+        "TK": {
+          "arrival": "07:45",
+          "departure": "07:47",
+          "platform": 1,
+          "days": ["Mon", "Wed", "Fri", "Sun"]
+        },
+        "DVG": {
+          "arrival": "10:30",
+          "departure": "10:35",
+          "platform": 3,
+          "days": ["Mon", "Wed", "Fri", "Sun"]
+        }
+      },
+      "coaches": [
+        {"type": "ENGINE", "label": "ಇಂಜಿನ್", "count": 1, "color": "#FF6B35"},
+        {"type": "GENERAL", "label": "ಸಾಮಾನ್ಯ", "count": 3, "color": "#FFD700"},
+        {"type": "LADIES", "label": "ಮಹಿಳಾ", "count": 1, "color": "#FF69B4"},
+        {"type": "SLEEPER", "label": "ಸ್ಲೀಪರ್", "count": 4, "color": "#4CAF50"},
+        {"type": "AC", "label": "AC", "count": 2, "color": "#2196F3"},
+        {"type": "GUARD", "label": "ಗಾರ್ಡ್", "count": 1, "color": "#FF6B35"}
+      ],
+      "announcement_kannada": "ಗಮನಿಸಿ! ರಾಣಿ ಚೆನ್ನಮ್ಮ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ರೈಲು ಸಂಖ್ಯೆ ಹದಿನಾರು ಐದು ಎಂಟು ಒಂಬತ್ತು, ಹುಬ್ಬಳ್ಳಿಗೆ ಹೋಗುವ ರೈಲು, ನಿಲ್ದಾಣ ಸಂಖ್ಯೆ ಎರಡರಲ್ಲಿ ಬರುತ್ತಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿಗಳು ಮುಂದೆ ಇವೆ. ದಯವಿಟ್ಟು ಹಳಿಯಿಂದ ದೂರ ನಿಲ್ಲಿ."
+    },
+    {
+      "train_no": "12779",
+      "train_name": "Goa Express",
+      "kannada_name": "ಗೋವಾ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+      "from": "SBC",
+      "to": "MYS",
+      "station_timings": {
+        "YPR": {
+          "arrival": "08:45",
+          "departure": "08:50",
+          "platform": 1,
+          "days": ["Tue", "Thu", "Sat"]
+        },
+        "TK": {
+          "arrival": "10:10",
+          "departure": "10:12",
+          "platform": 2,
+          "days": ["Tue", "Thu", "Sat"]
+        }
+      },
+      "coaches": [
+        {"type": "ENGINE", "label": "ಇಂಜಿನ್", "count": 1, "color": "#FF6B35"},
+        {"type": "GENERAL", "label": "ಸಾಮಾನ್ಯ", "count": 2, "color": "#FFD700"},
+        {"type": "LADIES", "label": "ಮಹಿಳಾ", "count": 1, "color": "#FF69B4"},
+        {"type": "SLEEPER", "label": "ಸ್ಲೀಪರ್", "count": 6, "color": "#4CAF50"},
+        {"type": "AC", "label": "AC", "count": 3, "color": "#2196F3"},
+        {"type": "GUARD", "label": "ಗಾರ್ಡ್", "count": 1, "color": "#FF6B35"}
+      ],
+      "announcement_kannada": "ಗಮನಿಸಿ! ಗೋವಾ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ರೈಲು ಸಂಖ್ಯೆ ಹನ್ನೆರಡು ಏಳು ಏಳು ಒಂಬತ್ತು, ಮೈಸೂರಿಗೆ ಹೋಗುವ ರೈಲು, ನಿಲ್ದಾಣ ಸಂಖ್ಯೆ ಒಂದರಲ್ಲಿ ಬರುತ್ತಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿಗಳು ಮುಂಭಾಗದಲ್ಲಿ ಇವೆ. ದಯವಿಟ್ಟು ಸರದಿಯಲ್ಲಿ ನಿಲ್ಲಿ."
+    },
+    {
+      "train_no": "17301",
+      "train_name": "Mysuru Hubballi Express",
+      "kannada_name": "ಮೈಸೂರು ಹುಬ್ಬಳ್ಳಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+      "from": "MYS",
+      "to": "HBL",
+      "station_timings": {
+        "YPR": {
+          "arrival": "11:20",
+          "departure": "11:25",
+          "platform": 3,
+          "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+        },
+        "DVG": {
+          "arrival": "14:15",
+          "departure": "14:20",
+          "platform": 2,
+          "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+        }
+      },
+      "coaches": [
+        {"type": "ENGINE", "label": "ಇಂಜಿನ್", "count": 1, "color": "#FF6B35"},
+        {"type": "GENERAL", "label": "ಸಾಮಾನ್ಯ", "count": 4, "color": "#FFD700"},
+        {"type": "LADIES", "label": "ಮಹಿಳಾ", "count": 1, "color": "#FF69B4"},
+        {"type": "SLEEPER", "label": "ಸ್ಲೀಪರ್", "count": 5, "color": "#4CAF50"},
+        {"type": "AC", "label": "AC", "count": 1, "color": "#2196F3"},
+        {"type": "GUARD", "label": "ಗಾರ್ಡ್", "count": 1, "color": "#FF6B35"}
+      ],
+      "announcement_kannada": "ಗಮನಿಸಿ! ಮೈಸೂರು ಹುಬ್ಬಳ್ಳಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ರೈಲು ಸಂಖ್ಯೆ ಹದಿನೇಳು ಮೂರು ಶೂನ್ಯ ಒಂದು, ಹುಬ್ಬಳ್ಳಿಗೆ ಹೋಗುವ ರೈಲು, ನಿಲ್ದಾಣ ಸಂಖ್ಯೆ ಮೂರರಲ್ಲಿ ಬರುತ್ತಿದೆ. ನಾಲ್ಕು ಸಾಮಾನ್ಯ ಬೋಗಿಗಳು ಇಂಜಿನ್ ಹಿಂದೆ ಇವೆ. ದಯವಿಟ್ಟು ಎಚ್ಚರಿಕೆಯಿಂದ ಏರಿ."
+    },
+    {
+      "train_no": "56903",
+      "train_name": "Bengaluru Tumkur Passenger",
+      "kannada_name": "ಬೆಂಗಳೂರು ತುಮಕೂರು ಪ್ಯಾಸೆಂಜರ್",
+      "from": "SBC",
+      "to": "TK",
+      "station_timings": {
+        "YPR": {
+          "arrival": "13:40",
+          "departure": "13:45",
+          "platform": 1,
+          "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+        }
+      },
+      "coaches": [
+        {"type": "ENGINE", "label": "ಇಂಜಿನ್", "count": 1, "color": "#FF6B35"},
+        {"type": "GENERAL", "label": "ಸಾಮಾನ್ಯ", "count": 6, "color": "#FFD700"},
+        {"type": "LADIES", "label": "ಮಹಿಳಾ", "count": 1, "color": "#FF69B4"},
+        {"type": "GUARD", "label": "ಗಾರ್ಡ್", "count": 1, "color": "#FF6B35"}
+      ],
+      "announcement_kannada": "ಗಮನಿಸಿ! ಬೆಂಗಳೂರು ತುಮಕೂರು ಪ್ಯಾಸೆಂಜರ್ ರೈಲು ಸಂಖ್ಯೆ ಐವತ್ತಾರು ಒಂಬತ್ತು ಶೂನ್ಯ ಮೂರು, ತುಮಕೂರಿಗೆ ಹೋಗುವ ರೈಲು, ನಿಲ್ದಾಣ ಸಂಖ್ಯೆ ಒಂದರಲ್ಲಿ ಬರುತ್ತಿದೆ. ಎಲ್ಲಾ ಬೋಗಿಗಳು ಸಾಮಾನ್ಯ ವರ್ಗ. ಮಹಿಳಾ ಬೋಗಿ ಮಧ್ಯದಲ್ಲಿ ಇದೆ."
+    }
+  ]
+}

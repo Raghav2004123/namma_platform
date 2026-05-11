@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "662526153222",
+    "project_id": "nammaplatform-19a73",
+    "storage_bucket": "nammaplatform-19a73.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:662526153222:android:4fb3552203408291796987",
+        "android_client_info": {
+          "package_name": "com.namma.platform"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "662526153222-1u86i38chj0h5rpbvutbeoafufeve66d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.namma.platform",
+            "certificate_hash": "4fbde06e3b7757b068767bfef0158b6322b9eb79"
+          }
+        },
+        {
+          "client_id": "662526153222-lv06hnt7mg1bjraqbu3lvkqg57aq53ek.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1FmdGCybBN9Bh7HiM1qG-9fapybXumRg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "662526153222-lv06hnt7mg1bjraqbu3lvkqg57aq53ek.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
